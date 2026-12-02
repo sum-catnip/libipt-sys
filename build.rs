@@ -65,6 +65,10 @@ fn main() {
         "cargo:rustc-link-search=native={}",
         dst.join("lib").to_string_lossy()
     );
+    println!(
+        "cargo:rustc-link-search=native={}",
+        dst.join("lib64").to_string_lossy()
+    );
 
     let bindings = bindgen::Builder::default()
         .header(dst.join("include").join("intel-pt.h").to_string_lossy())
