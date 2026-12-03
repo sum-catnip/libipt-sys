@@ -3,7 +3,7 @@ name = "libipt-sys"
 description = "Bindgen-generated bindings for Intel's libipt (Processor Trace) library"
 repository = "https://github.com/sum-catnip/libipt-sys"
 license = "MIT"
-version = "0.2.4"
+version = "0.3.0"
 documentation = "https://docs.rs/libipt-sys/"
 authors = [
   "catnip <catnip@catnip.fyi>",
@@ -34,5 +34,5 @@ exclude = [
 libipt_master = []
 
 [build-dependencies]
-cmake = "0.1.50"
-bindgen = "0.72.0"
+cmake = "0.1.58"
+bindgen = "0.73.2"
