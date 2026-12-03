@@ -21,7 +21,7 @@ mod tests {
                 libipt_version.minor,
                 libipt_version.patch
             ),
-            (2, 1, 2)
+            (2, 2, 1)
         );
     }
 }
